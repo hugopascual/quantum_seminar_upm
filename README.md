@@ -1,8 +1,13 @@
 # Seminario de Programación Cuantica
 
-Repositorio del seminario de programación cuántica de la UPM.
+Repositorio sobre seminarios de programación cuántica de la UPM.
 
-## Setup
+## IBM
+
+- [IBM Quantum Platform](https://quantum.cloud.ibm.com/)
+- [IBM Qiskit](https://www.ibm.com/quantum/qiskit)
+
+### Setup
 
 ```shell
 python3 -m venv .quantum_venv
@@ -15,8 +20,4 @@ Instalar dependencias:
 pip install -r requirements.txt
 ```
 
-## IBM
-
-- [IBM Quantum Experience](https://quantum-computing.ibm.com/)
-- https://www.ibm.com/quantum/qiskit
-- https://quantum.cloud.ibm.com/
+## Fujitsu
